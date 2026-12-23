@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TilePack — Daily Block Puzzle | KROSS</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --text: #1f242d;
+      --muted: #6b7280;
+      --border: #dfddd5;
+      --teal: #4aa3a2;
+      --coral: #d96b5a;
+      --amber: #e5b94c;
+      --violet: #8e6bbf;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      max-width: 520px;
+      width: 100%;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(31, 36, 45, 0.06);
+    }
+    .logo {
+      display: inline-grid;
+      grid-template-columns: repeat(3, 18px);
+      gap: 5px;
+      padding: 12px;
+      background: #262b36;
+      border-radius: 16px;
+      margin-bottom: 18px;
+    }
+    .cell { width: 18px; height: 18px; border-radius: 4px; }
+    .c-teal { background: var(--teal); }
+    .c-coral { background: var(--coral); }
+    .c-amber { background: var(--amber); }
+    .c-violet { background: var(--violet); }
+    .c-dark { background: #1c2029; }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .subtitle { font-size: 15px; color: var(--muted); line-height: 1.6; margin-bottom: 24px; }
+    .actions { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.88; }
+    .btn-primary { background: #1f242d; color: #ffffff; }
+    .btn-secondary { background: #eceae3; color: #1f242d; }
+    .footer {
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      line-height: 1.6;
+    }
+    .footer a { color: var(--teal); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo" aria-hidden="true">
+      <div class="cell c-teal"></div><div class="cell c-teal"></div><div class="cell c-coral"></div>
+      <div class="cell c-violet"></div><div class="cell c-dark"></div><div class="cell c-coral"></div>
+      <div class="cell c-violet"></div><div class="cell c-amber"></div><div class="cell c-amber"></div>
+    </div>
+    <h1>TilePack</h1>
+    <p class="subtitle">
+      매일 새로운 공간 로직 퍼즐 · Daily Spatial Block Puzzle<br />
+      EASY · MEDIUM · HARD · EXTRA 10×10
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://apps.apple.com/us/app/tilepack-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%B8%94%EB%A1%9D-%ED%8D%BC%EC%A6%90/id6849075144" target="_blank" rel="noopener">
+        App Store에서 다운로드 (iOS)
+      </a>
+      <a class="btn btn-secondary" href="https://different-cephalopod-f55.notion.site/TilePack-4366008b2a008097b133f96110d827ca" target="_blank" rel="noopener">
+        지원 및 개인정보처리방침 · Support &amp; Privacy
+      </a>
+    </div>
+    <footer class="footer">
+      Developed by <strong>KROSS</strong><br />
+      Contact: <a href="mailto:help.kross@gmail.com">help.kross@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
